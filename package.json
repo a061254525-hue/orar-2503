@@ -1,0 +1,10 @@
+{
+  "name": "orar-2503",
+  "private": true,
+  "description": "Расписание группы IAFR2503 R (FMI USM) с ежедневной синхронизацией из таблицы факультета",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "serve": "npx --yes serve site"
+  }
+}

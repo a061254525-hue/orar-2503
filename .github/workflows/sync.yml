@@ -1,0 +1,96 @@
+name: Синхронизация и публикация
+
+on:
+  schedule:
+    # GitHub понимает только UTC. Чтобы круглый год было 12:00 по Кишинёву,
+    # запускаемся дважды (09:00 и 10:00 UTC), а шаг «Проверить время» ниже
+    # пропускает запуск, если в Кишинёве сейчас не 12 часов.
+    - cron: "0 9 * * *"     # 12:00 летом (UTC+3)
+    - cron: "0 10 * * *"    # 12:00 зимой (UTC+2)
+  workflow_dispatch:        # кнопка «Run workflow»: ручной запуск и смена таблицы
+    inputs:
+      source_url:
+        description: "Новая ссылка на таблицу (пусто — оставить текущую из config.json)"
+        required: false
+        default: ""
+      group:
+        description: "Группа, часть заголовка колонки (пусто — оставить текущую)"
+        required: false
+        default: ""
+  push:
+    branches: [main]        # публикация после ваших правок в коде
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.when.outputs.run }}
+    steps:
+      - name: Проверить время (12:00 по Кишинёву)
+        id: when
+        run: |
+          HOUR=$(TZ=Europe/Chisinau date +%H)
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$HOUR" = "12" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "В Кишинёве сейчас $HOUR ч — это второй, лишний запуск, пропускаю."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.when.outputs.run == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.when.outputs.run == 'true'
+        with:
+          node-version: "22"
+
+      - name: Скачать таблицу и сравнить
+        if: steps.when.outputs.run == 'true'
+        env:
+          # значения из формы передаются через env, а не подставляются в команду
+          SOURCE_URL: ${{ github.event.inputs.source_url }}
+          GROUP: ${{ github.event.inputs.group }}
+        run: node scripts/sync.mjs
+
+      - name: Сохранить изменения в репозиторий
+        if: steps.when.outputs.run == 'true'
+        run: |
+          git config user.name "orar-bot"
+          git config user.email "orar-bot@users.noreply.github.com"
+          git add site/data/ config.json
+          if git diff --cached --quiet; then
+            echo "Нечего коммитить"
+          else
+            if git diff --cached --quiet -- config.json; then MSG="Синхронизация расписания"; else MSG="Новый источник расписания"; fi
+            git commit -m "$MSG $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+        if: steps.when.outputs.run == 'true'
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.when.outputs.run == 'true'
+        with:
+          path: site
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

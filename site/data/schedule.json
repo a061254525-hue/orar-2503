@@ -1,0 +1,1127 @@
+{
+ "group": "IAFR2503 R",
+ "days": {
+  "2026-11-23": {
+   "date": "2026-11-23",
+   "weekday": "Luni",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Etica prof și acad",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "M. Marin",
+     "room": "9/2a"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Etica prof și acad",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "M. Marin",
+     "room": "9/2a"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "I",
+     "subject": "BD",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "143/4"
+    }
+   ]
+  },
+  "2026-11-24": {
+   "date": "2026-11-24",
+   "weekday": "Marți",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "L. str.",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "G. Ciudin",
+     "room": "222/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "L. str.",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "G. Ciudin",
+     "room": "222/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "II",
+     "subject": "BD",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "423/4"
+    }
+   ]
+  },
+  "2026-11-25": {
+   "date": "2026-11-25",
+   "weekday": "Miercuri",
+   "items": [
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "I",
+     "subject": "BD",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "237/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "II",
+     "subject": "Mat. discr graf.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "C. Țurcanu",
+     "room": "9/2a"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "I",
+     "subject": "BD",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "350/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "II",
+     "subject": "Mat. discr graf.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "C. Țurcanu",
+     "room": "9/2a"
+    }
+   ]
+  },
+  "2026-11-26": {
+   "date": "2026-11-26",
+   "weekday": "Joi",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "I",
+     "subject": "Mat. discr graf.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "C. Țurcanu",
+     "room": "9/2a"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "I",
+     "subject": "Mat. discr graf.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "C. Țurcanu",
+     "room": "9/2a"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "II",
+     "subject": "BD",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "216a/4a"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "II",
+     "subject": "BD",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "143/4"
+    }
+   ]
+  },
+  "2026-11-27": {
+   "date": "2026-11-27",
+   "weekday": "Vineri",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "L. str.",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "G. Ciudin",
+     "room": "213a/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Etica prof și acad",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "M. Marin",
+     "room": "213a/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Etica prof și acad",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "M. Marin",
+     "room": "213a/4"
+    }
+   ]
+  },
+  "2026-11-28": {
+   "date": "2026-11-28",
+   "weekday": "Sîmbătă",
+   "items": [
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "I",
+     "subject": "Tehn. de progr.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Anghelova",
+     "room": "143/4"
+    },
+    {
+     "time": "11:30-13:00",
+     "slot_time": "11:30-13:00",
+     "sub": "",
+     "subject": "L. str.",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "G. Ciudin",
+     "room": "213a/4"
+    },
+    {
+     "time": "13:15-14:45",
+     "slot_time": "13:15-14:45",
+     "sub": "",
+     "subject": "L. str.",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "G. Ciudin",
+     "room": "213a/4"
+    },
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "II",
+     "subject": "Tehn. de progr.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Anghelova",
+     "room": "143/4"
+    }
+   ]
+  },
+  "2026-11-29": {
+   "date": "2026-11-29",
+   "weekday": "Duminică",
+   "items": [
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "I",
+     "subject": "Tehn. de progr.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Anghelova",
+     "room": "143/4"
+    },
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "I",
+     "subject": "Tehn. de progr.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Anghelova",
+     "room": "143/4"
+    },
+    {
+     "time": "11:30-13:00",
+     "slot_time": "11:30-13:00",
+     "sub": "II",
+     "subject": "Tehn. de progr.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Anghelova",
+     "room": "143/4"
+    },
+    {
+     "time": "13:15-14:45",
+     "slot_time": "13:15-14:45",
+     "sub": "II",
+     "subject": "Tehn. de progr.",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Anghelova",
+     "room": "143/4"
+    }
+   ]
+  },
+  "2026-11-30": {
+   "date": "2026-11-30",
+   "weekday": "Luni",
+   "items": [
+    {
+     "time": "16:45-19:00",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Mat. discretă",
+     "type": "examen",
+     "exam": true,
+     "teacher": "I. Cucu",
+     "room": "222/4"
+    }
+   ]
+  },
+  "2026-12-01": {
+   "date": "2026-12-01",
+   "weekday": "Marți",
+   "items": [
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Antreprenoriat inovativ",
+     "type": "",
+     "exam": false,
+     "teacher": "V. Cazacu",
+     "room": "407/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Antreprenoriat inovativ",
+     "type": "",
+     "exam": false,
+     "teacher": "V. Cazacu",
+     "room": "407/4"
+    }
+   ]
+  },
+  "2026-12-02": {
+   "date": "2026-12-02",
+   "weekday": "Miercuri",
+   "items": [
+    {
+     "time": "16:45-19:00",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "BD",
+     "type": "examen",
+     "exam": true,
+     "teacher": "B. Vișnevschi",
+     "room": "113/4"
+    }
+   ]
+  },
+  "2026-12-03": {
+   "date": "2026-12-03",
+   "weekday": "Joi",
+   "items": [
+    {
+     "time": "16:45-19:00",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "L. str.",
+     "type": "examen",
+     "exam": true,
+     "teacher": "G. Ciudin",
+     "room": "213a/4"
+    }
+   ]
+  },
+  "2026-12-04": {
+   "date": "2026-12-04",
+   "weekday": "Vineri",
+   "items": [
+    {
+     "time": "16:45-19:00",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Etica prof și acad",
+     "type": "examen",
+     "exam": true,
+     "teacher": "M. Marin",
+     "room": "251/4"
+    }
+   ]
+  },
+  "2026-12-05": {
+   "date": "2026-12-05",
+   "weekday": "Sîmbătă",
+   "items": [
+    {
+     "time": "11:30-13:45",
+     "slot_time": "11:30-13:00",
+     "sub": "",
+     "subject": "Tehn. de progr.",
+     "type": "examen",
+     "exam": true,
+     "teacher": "I. Anghelova",
+     "room": "401/4"
+    }
+   ]
+  },
+  "2026-12-06": {
+   "date": "2026-12-06",
+   "weekday": "Duminică",
+   "items": [
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "",
+     "subject": "Criptografie și securitatea informației",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "113/4"
+    },
+    {
+     "time": "11:30-13:00",
+     "slot_time": "11:30-13:00",
+     "sub": "",
+     "subject": "Criptografie și securitatea informației",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "113/4"
+    }
+   ]
+  },
+  "2026-12-07": {
+   "date": "2026-12-07",
+   "weekday": "Luni",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "216a/4a"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "222/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "II",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "143/4"
+    }
+   ]
+  },
+  "2026-12-08": {
+   "date": "2026-12-08",
+   "weekday": "Marți",
+   "items": [
+    {
+     "time": "13:15-16:45",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Antreprenoriat inovativ",
+     "type": "",
+     "exam": false,
+     "teacher": "V. Cazacu",
+     "room": "229/3"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "404/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "350/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "401/4"
+    }
+   ]
+  },
+  "2026-12-09": {
+   "date": "2026-12-09",
+   "weekday": "Miercuri",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "145a/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "113/4"
+    }
+   ]
+  },
+  "2026-12-10": {
+   "date": "2026-12-10",
+   "weekday": "Joi",
+   "items": [
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "145a/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "145a/4"
+    }
+   ]
+  },
+  "2026-12-11": {
+   "date": "2026-12-11",
+   "weekday": "Vineri",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "II",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "251/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "401/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "I",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "326/4"
+    }
+   ]
+  },
+  "2026-12-12": {
+   "date": "2026-12-12",
+   "weekday": "Sîmbătă",
+   "items": [
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "",
+     "subject": "Criptografie și securitatea informației",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "113/4"
+    },
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "",
+     "subject": "Criptografie și securitatea informației",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "113/4"
+    },
+    {
+     "time": "11:30-13:00",
+     "slot_time": "11:30-13:00",
+     "sub": "",
+     "subject": "Antreprenoriat inovativ",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "V. Cazacu",
+     "room": "113/4"
+    },
+    {
+     "time": "13:15-14:45",
+     "slot_time": "13:15-14:45",
+     "sub": "",
+     "subject": "Antreprenoriat inovativ",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "V. Cazacu",
+     "room": "113/4"
+    }
+   ]
+  },
+  "2026-12-13": {
+   "date": "2026-12-13",
+   "weekday": "Duminică",
+   "items": [
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "I",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "145a/4"
+    },
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "II",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Jeleascov",
+     "room": "145/4"
+    },
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "I",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "145a/4"
+    },
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "II",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Jeleascov",
+     "room": "145/4"
+    },
+    {
+     "time": "11:30-13:00",
+     "slot_time": "11:30-13:00",
+     "sub": "",
+     "subject": "Antreprenoriat inovativ",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "V. Cazacu",
+     "room": "222/4"
+    },
+    {
+     "time": "13:15-14:45",
+     "slot_time": "13:15-14:45",
+     "sub": "",
+     "subject": "Antreprenoriat inovativ",
+     "type": "seminar",
+     "exam": false,
+     "teacher": "V. Cazacu",
+     "room": "222/4"
+    }
+   ]
+  },
+  "2026-12-14": {
+   "date": "2026-12-14",
+   "weekday": "Luni",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "I",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "143/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "143/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "II",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "143/4"
+    }
+   ]
+  },
+  "2026-12-15": {
+   "date": "2026-12-15",
+   "weekday": "Marți",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "II",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "218/4a"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "218/4a"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "423/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "113/4"
+    }
+   ]
+  },
+  "2026-12-16": {
+   "date": "2026-12-16",
+   "weekday": "Miercuri",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "I",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "326/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "I",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "326/4"
+    }
+   ]
+  },
+  "2026-12-17": {
+   "date": "2026-12-17",
+   "weekday": "Joi",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "415/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "145/4"
+    }
+   ]
+  },
+  "2026-12-18": {
+   "date": "2026-12-18",
+   "weekday": "Vineri",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "I",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "326/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "326/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "II",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "326/4"
+    }
+   ]
+  },
+  "2026-12-19": {
+   "date": "2026-12-19",
+   "weekday": "Sîmbătă",
+   "items": [
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "I",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "145/4"
+    },
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "II",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Jeleascov",
+     "room": "145a/4"
+    }
+   ]
+  },
+  "2026-12-20": {
+   "date": "2026-12-20",
+   "weekday": "Duminică",
+   "items": [
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "I",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "143/4"
+    },
+    {
+     "time": "08:00-09:30",
+     "slot_time": "08:00-09:30",
+     "sub": "II",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Jeleascov",
+     "room": "145/4"
+    },
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "I",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "O. Cerbu",
+     "room": "143/4"
+    },
+    {
+     "time": "09:45-11:15",
+     "slot_time": "09:45-11:15",
+     "sub": "II",
+     "subject": "Criptografie și securitatea informației",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "I. Jeleascov",
+     "room": "145/4"
+    },
+    {
+     "time": "11:30-13:00",
+     "slot_time": "11:30-13:00",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "145/4"
+    },
+    {
+     "time": "13:15-14:45",
+     "slot_time": "13:15-14:45",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "145/4"
+    }
+   ]
+  },
+  "2026-12-21": {
+   "date": "2026-12-21",
+   "weekday": "Luni",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "216a/4a"
+    },
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "218/4a"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "I",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "251/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "I",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "251/4"
+    }
+   ]
+  },
+  "2026-12-22": {
+   "date": "2026-12-22",
+   "weekday": "Marți",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "II",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "326/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "prelegere",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "222/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "I",
+     "subject": "Proiectarea sistemelor informatice",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "N. Pleșca",
+     "room": "237/4"
+    }
+   ]
+  },
+  "2026-12-23": {
+   "date": "2026-12-23",
+   "weekday": "Miercuri",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "145a/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Grafica și Animația",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "A. Șchiopu",
+     "room": "143/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "350/4"
+    },
+    {
+     "time": "18:30-20:00",
+     "slot_time": "18:30-20:00",
+     "sub": "",
+     "subject": "Design UI/UX",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "V. Vișnevschi",
+     "room": "350/4"
+    }
+   ]
+  },
+  "2026-12-24": {
+   "date": "2026-12-24",
+   "weekday": "Joi",
+   "items": [
+    {
+     "time": "15:00-16:30",
+     "slot_time": "15:00-16:30",
+     "sub": "II",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "423/4"
+    },
+    {
+     "time": "16:45-18:15",
+     "slot_time": "16:45-18:15",
+     "sub": "II",
+     "subject": "Dezvoltarea Web avansată",
+     "type": "laborator",
+     "exam": false,
+     "teacher": "B. Vișnevschi",
+     "room": "423/4"
+    }
+   ]
+  }
+ }
+}

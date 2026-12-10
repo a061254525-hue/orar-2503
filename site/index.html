@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Расписание IAFR2503 R</title>
+<meta name="description" content="Расписание занятий и экзаменов группы IAFR2503 R, FMI USM. Обновляется ежедневно из таблицы факультета.">
+<meta name="theme-color" content="#12306b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: practical, calm, glanceable — a timetable you check on the bus.
+   IDEA: the faculty's printed timetable turned into a pocket departure board.
+   PICTURE: the schedule itself — big hanging times, today's board on a deep band.
+   COLOUR and TYPE: deep university blue band, white sheet, coral for exams; Manrope, tabular figures.
+   LAYOUT: modest title, today board, filters, day list, change log, sync footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1220);--ink:light-dark(#121826,#e8ecf5);--mut:light-dark(#5b6478,#9aa4ba);--line:light-dark(#e4e8f0,#1f2a40);--band:light-dark(#12306b,#0f2552);--bandink:#f3f6ff;--acc:light-dark(#e2473b,#ff6b5e);--chip:light-dark(#eef2fa,#18223a);--new:light-dark(#0f7a5a,#43d19e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;margin:0;text-wrap:balance;font-weight:800}
+h2{font-size:22px;margin:0 0 12px;font-weight:800}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--band);color:var(--bandink)}
+.top .sub{opacity:.8;margin:6px 0 22px}
+.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.card{background:rgba(255,255,255,.08);border-radius:14px;padding:18px 20px}
+.card .k{font-size:13px;opacity:.75}
+.card .big{font-size:clamp(28px,4.5vw,40px);font-weight:800;line-height:1.1;white-space:nowrap}
+.card .s{font-weight:600;margin-top:4px}
+.card .d{opacity:.8;font-size:14px}
+.today-list{margin-top:14px;display:grid;gap:6px}
+.today-list div{display:flex;gap:12px;font-size:15px}
+.today-list b{white-space:nowrap;min-width:6.2em}
+.today-list .past{opacity:.45}
+@media(max-width:600px){.board{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top">
+ <div class="wrap">
+  <h1>Расписание IAFR2503 R</h1>
+  <div class="sub" id="subtitle">FMI USM · сессия 23.11 – 24.12.2026</div>
+  <div class="board">
+   <div class="card" id="nowCard"><div class="k">Загрузка…</div></div>
+   <div class="card" id="todayCard"><div class="k">Сегодня</div></div>
+  </div>
+ </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;background:var(--chip);border-radius:12px;padding:3px}
+.seg button,.tg{font:600 15px Manrope,sans-serif;border:0;background:none;color:var(--ink);min-height:40px;padding:0 14px;border-radius:9px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--band);color:#fff}
+.tg{background:var(--chip)}
+.tg[aria-pressed=true]{outline:2px solid var(--band)}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar .lbl{color:var(--mut);font-size:14px;margin-inline-end:4px}
+</style>
+<nav class="bar"><div class="wrap">
+ <span class="lbl">Подгруппа</span>
+ <div class="seg" id="subSeg">
+  <button data-v="all" aria-pressed="true">Все</button><button data-v="I" aria-pressed="false">I</button><button data-v="II" aria-pressed="false">II</button>
+ </div>
+ <button class="tg" id="pastBtn" aria-pressed="false">Прошедшие дни</button>
+ <button class="tg" id="examBtn" aria-pressed="false">Только экзамены</button>
+</div></nav>
+
+<style>
+.day{padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:70px}
+.day h3{margin:0 0 10px;font-size:18px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.day h3 small{color:var(--mut);font-weight:600;font-size:14px}
+.day.is-today h3::after{content:"сегодня";font-size:12px;background:var(--acc);color:#fff;padding:2px 8px;border-radius:99px}
+.day.past{opacity:.55}
+.row{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:16px;padding:10px 0}
+.row+.row{border-top:1px dashed var(--line)}
+.t{font-size:22px;font-weight:800;line-height:1.15;white-space:nowrap}
+.t small{display:block;font-size:13px;color:var(--mut);font-weight:600}
+.subj{font-weight:700;font-size:17px}
+.meta{color:var(--mut);font-size:15px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.chip{font-size:13px;font-weight:600;background:var(--chip);border-radius:99px;padding:2px 10px;white-space:nowrap}
+.chip.g{background:var(--band);color:#fff}
+.chip.ch{background:transparent;color:var(--new);outline:1px solid var(--new)}
+.row.exam .t,.row.exam .subj{color:var(--acc)}
+.row.exam .chip.e{background:var(--acc);color:#fff}
+.empty{color:var(--mut);padding:30px 0}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr);gap:2px}.t{font-size:20px}.t small{display:inline;margin-inline-start:8px}}
+</style>
+<main class="band" style="padding-top:8px"><div class="wrap" id="days"><p class="empty">Загружаю расписание…</p></div></main>
+
+<style>
+.log{background:var(--chip)}
+.log ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.log li{background:var(--bg);border-radius:12px;padding:12px 14px;font-size:15px}
+.log li .w{color:var(--mut);font-size:13px}
+.log del{color:var(--acc)}.log ins{color:var(--new);text-decoration:none}
+.foot{color:var(--mut);font-size:14px;margin-top:18px}
+.foot a{color:inherit}
+</style>
+<section class="band log"><div class="wrap">
+ <h2>Изменения в расписании</h2>
+ <ul id="log"><li>Пока изменений не было — проверка идёт каждый день.</li></ul>
+ <p class="foot" id="sync">Данные: <a href="https://docs.google.com/spreadsheets/d/1AmjwGK1xIyPKrWkHi0a93VrHCcORLAXtabxfPp5LrLs/edit">таблица факультета</a>.</p>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WD=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'],WDL=['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота'];
+const MON=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const TYPE={prelegere:'лекция',laborator:'лаб.',seminar:'семинар',examen:'экзамен'};
+const pad=n=>String(n).padStart(2,'0');
+const localISO=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parseD=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const mins=t=>{const[h,m]=t.split(':').map(Number);return h*60+m};
+let st={sub:'all',past:false,exam:false};
+try{Object.assign(st,JSON.parse(localStorage.getItem('orar2503')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('orar2503',JSON.stringify(st))}catch(e){}};
+let DAYS=[],CHANGES=[],META=null;
+
+function visible(it){if(st.exam&&!it.exam)return false;return !it.sub||st.sub==='all'||it.sub===st.sub}
+// merge consecutive identical pairs into one block
+function blocks(items){
+ const out=[];
+ for(const it of items.filter(visible)){
+  const[a,b]=it.time.split('-');
+  const p=out.find(o=>o.subject===it.subject&&o.type===it.type&&o.teacher===it.teacher&&o.room===it.room&&o.sub===it.sub&&mins(a)-mins(o.end)<=20&&mins(a)>=mins(o.end));
+  if(p){p.end=b;p.n++}else out.push({...it,start:a,end:b,n:1});
+ }
+ return out.sort((x,y)=>mins(x.start)-mins(y.start));
+}
+const changedKeys=()=>{const s=new Set(),lim=Date.now()-4*864e5;for(const c of CHANGES)if(Date.parse(c.at)>lim)s.add(c.date);return s};
+
+function renderDays(){
+ const today=localISO(new Date()),ch=changedKeys();
+ const list=DAYS.filter(d=>st.past||d.date>=today);
+ const html=list.map(d=>{
+  const bl=blocks(d.items||[]);
+  if(st.exam&&!bl.length)return '';
+  const dt=parseD(d.date);
+  const rows=bl.length?bl.map(b=>`<div class="row${b.exam?' exam':''}"><div class="t">${esc(b.start)}<small>до ${esc(b.end)}${b.n>1?' · '+b.n+' пары':''}</small></div><div><div class="subj">${esc(b.subject)}</div><div class="meta">${esc(b.teacher)}${b.room?' · ауд. '+esc(b.room):''}</div><div class="chips">${b.type?`<span class="chip${b.exam?' e':''}">${esc(TYPE[b.type]||b.type)}</span>`:''}${b.sub?`<span class="chip g">подгр. ${esc(b.sub)}</span>`:''}</div></div></div>`).join(''):'<div class="meta" style="padding:6px 0">Занятий нет</div>';
+  return `<section class="day${d.date===today?' is-today':''}${d.date<today?' past':''}" id="d${d.date.replace(/-/g,'')}"><h3>${WD[dt.getDay()]}, ${dt.getDate()} ${MON[dt.getMonth()]}${ch.has(d.date)?' <span class="chip ch">изменено</span>':''}</h3>${rows}</section>`;
+ }).join('');
+ $('#days').innerHTML=html||`<p class="empty">${DAYS.length?(st.exam?'Экзаменов впереди нет.':'Сессия закончилась — впереди занятий нет. Включите «Прошедшие дни», чтобы посмотреть всё.'):'Расписание ещё не загружено.'}</p>`;
+}
+
+function renderBoard(){
+ const now=new Date(),today=localISO(now),nm=now.getHours()*60+now.getMinutes();
+ const all=[];
+ for(const d of DAYS)for(const b of blocks(d.items||[]))all.push({...b,date:d.date});
+ const cur=all.find(b=>b.date===today&&mins(b.start)<=nm&&nm<mins(b.end));
+ const next=all.find(b=>b.date>today||(b.date===today&&mins(b.start)>nm));
+ const nc=$('#nowCard');
+ const show=(lbl,b,extra)=>{const dt=parseD(b.date);const when=b.date===today?'сегодня':b.date===localISO(new Date(now.getTime()+864e5))?'завтра':`${WDL[dt.getDay()]}, ${dt.getDate()} ${MON[dt.getMonth()]}`;
+  nc.innerHTML=`<div class="k">${lbl}</div><div class="big">${esc(b.start)}–${esc(b.end)}</div><div class="s">${esc(b.subject)}${b.exam?' — экзамен':''}</div><div class="d">${esc(when)}${b.room?' · ауд. '+esc(b.room):''}${b.sub?' · подгр. '+esc(b.sub):''}${extra||''}</div>`};
+ if(cur)show('Сейчас идёт',cur,` · ещё ${mins(cur.end)-nm} мин`);
+ else if(next){let ex='';if(next.date===today){const m=mins(next.start)-nm;ex=` · через ${m>=60?Math.floor(m/60)+' ч ':''}${m%60} мин`}show('Следующая пара',next,ex)}
+ else nc.innerHTML=DAYS.length?'<div class="k">Следующая пара</div><div class="s">Занятий впереди нет</div>':'<div class="k">Нет данных</div>';
+ const td=all.filter(b=>b.date===today);
+ const nexEx=all.find(b=>b.exam&&b.date>=today);
+ $('#todayCard').innerHTML=`<div class="k">Сегодня, ${now.getDate()} ${MON[now.getMonth()]}</div>`+(td.length?`<div class="today-list">${td.map(b=>`<div class="${mins(b.end)<=nm?'past':''}"><b>${esc(b.start)}–${esc(b.end)}</b><span>${esc(b.subject)}${b.sub?' ('+esc(b.sub)+')':''}</span></div>`).join('')}</div>`:'<div class="s" style="margin-top:8px">Занятий нет</div>')+(nexEx?`<div class="d" style="margin-top:12px">Ближайший экзамен: ${esc(nexEx.subject)}, ${parseD(nexEx.date).getDate()} ${MON[parseD(nexEx.date).getMonth()]}</div>`:'');
+}
+
+function renderLog(){
+ if(META){const s=new Date(META.synced_at);$('#sync').innerHTML=`Последняя синхронизация: ${s.getDate()} ${MON[s.getMonth()]}, ${pad(s.getHours())}:${pad(s.getMinutes())}.`+(/^https:\/\//.test(META.source||'')?` Источник: <a href="${esc(META.source)}" rel="noopener">таблица факультета</a>.`:'')}
+ if(!CHANGES.length)return;
+ const sorted=[...CHANGES].sort((a,b)=>b.at.localeCompare(a.at)).slice(0,30);
+ $('#log').innerHTML=sorted.map(c=>{const dt=parseD(c.date),w=new Date(c.at);
+  return `<li><div class="w">обнаружено ${w.getDate()} ${MON[w.getMonth()]} ${pad(w.getHours())}:${pad(w.getMinutes())}</div><b>${WD[dt.getDay()]}, ${dt.getDate()} ${MON[dt.getMonth()]}</b> — ${esc(c.summary||'')}${(c.removed||[]).map(x=>`<div><del>− ${esc(x)}</del></div>`).join('')}${(c.added||[]).map(x=>`<div><ins>+ ${esc(x)}</ins></div>`).join('')}</li>`}).join('');
+}
+const render=()=>{renderBoard();renderDays();renderLog()};
+
+function syncBtns(){
+ document.querySelectorAll('#subSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===st.sub));
+ $('#pastBtn').setAttribute('aria-pressed',st.past);$('#examBtn').setAttribute('aria-pressed',st.exam);
+}
+$('#subSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.sub=b.dataset.v;save();syncBtns();render()});
+$('#pastBtn').addEventListener('click',()=>{st.past=!st.past;save();syncBtns();renderDays()});
+$('#examBtn').addEventListener('click',()=>{st.exam=!st.exam;save();syncBtns();renderDays()});
+syncBtns();
+setInterval(renderBoard,60000);
+
+(async()=>{
+ const get=async f=>{const r=await fetch('data/'+f+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f+': '+r.status);return r.json()};
+ try{
+  const s=await get('schedule.json');
+  DAYS=Object.values(s.days||{}).filter(d=>d&&d.date).sort((a,b)=>a.date.localeCompare(b.date));
+  if(s.group){$('h1').textContent='Расписание '+s.group;document.title='Расписание '+s.group}
+  if(DAYS.length){const f=x=>x.slice(8,10)+'.'+x.slice(5,7);$('#subtitle').textContent='FMI USM · '+f(DAYS[0].date)+' – '+f(DAYS[DAYS.length-1].date)+'.'+DAYS[DAYS.length-1].date.slice(0,4)}
+ }catch(e){$('#days').innerHTML='<p class="empty">Не удалось загрузить расписание: '+esc(e.message)+'</p>';$('#nowCard').innerHTML='<div class="k">Нет данных</div>';return}
+ try{CHANGES=await get('changes.json')}catch(e){CHANGES=[]}
+ try{META=await get('meta.json')}catch(e){META=null}
+ render();
+})();
+}
+</script>
+</body>
+</html>
